@@ -1,0 +1,300 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+enum UserRole {
+  USER
+  ADMIN
+}
+
+enum AccountStatus {
+  ACTIVE
+  PENDING
+}
+
+enum SkillKind {
+  TECHNICAL
+  NON_TECHNICAL
+  CUSTOM
+}
+
+model User {
+  id                       String                      @id @default(cuid())
+  email                    String                      @unique
+  passwordHash             String
+  fullName                 String
+  displayName              String
+  initials                 String
+  role                     UserRole                    @default(USER)
+  isDemo                   Boolean                     @default(false)
+  onboardingCompleted      Boolean                     @default(false)
+  profileCompletionPercent Int                         @default(0)
+  accountStatus            AccountStatus               @default(ACTIVE)
+  lastActiveAt             DateTime                    @default(now())
+  createdAt                DateTime                    @default(now())
+  updatedAt                DateTime                    @updatedAt
+
+  profile                UserProfile?
+  education              Education?
+  financialBackground    FinancialBackground?
+  skills                 UserSkill[]
+  careerPreference       CareerPreference?
+  savedOpportunities     SavedOpportunity[]
+  trackedApplications    TrackedApplication[]
+  notificationPreference UserNotificationPreference?
+  auditLogs              AdminAuditLog[]             @relation("AdminActorLogs")
+
+  @@index([role])
+  @@index([accountStatus])
+}
+
+model UserProfile {
+  id          String   @id @default(cuid())
+  userId      String   @unique
+  userType    String   @default("student")
+  fullName    String   @default("")
+  dateOfBirth String   @default("")
+  state       String   @default("Maharashtra")
+  city        String   @default("")
+  phone       String?
+  gender      String?
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model Education {
+  id                       String   @id @default(cuid())
+  userId                   String   @unique
+  academicStatus           String   @default("current_student")
+  educationLevel           String   @default("Undergraduate (Bachelor's)")
+  institution              String   @default("")
+  course                   String   @default("")
+  branch                   String   @default("")
+  academicOrGraduationYear String   @default("3rd Year (Expected 2027)")
+  scoreScale               String   @default("cgpa")
+  scoreValue               String   @default("")
+  createdAt                DateTime @default(now())
+  updatedAt                DateTime @updatedAt
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model FinancialBackground {
+  id                      String   @id @default(cuid())
+  userId                  String   @unique
+  annualFamilyIncomeRange String?
+  socialCategory          String?
+  financialAidInterests   String[] @default([])
+  createdAt               DateTime @default(now())
+  updatedAt               DateTime @updatedAt
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model UserSkill {
+  id        String    @id @default(cuid())
+  userId    String
+  name      String
+  kind      SkillKind
+  createdAt DateTime  @default(now())
+  updatedAt DateTime  @updatedAt
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, name, kind])
+  @@index([userId])
+}
+
+model CareerPreference {
+  id                     String   @id @default(cuid())
+  userId                 String   @unique
+  opportunityTypes       String[] @default([])
+  workModes              String[] @default([])
+  preferredLocations     String   @default("")
+  minimumStipendOrSalary String?
+  careerGoals            String?
+  createdAt              DateTime @default(now())
+  updatedAt              DateTime @updatedAt
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model Opportunity {
+  id                          String   @id @default(cuid())
+  title                       String
+  organization                String
+  organizationDescription     String
+  category                    String
+  shortDescription            String
+  fullDescription             String
+  benefitLabel                String
+  benefitValue                String
+  benefitsList                String[] @default([])
+  isPaid                      Boolean  @default(false)
+  monthlyStipendInr           Int?
+  annualBenefitInr            Int?
+  educationLevels             String[] @default([])
+  fieldsOfStudy               String[] @default([])
+  skillsTags                  String[] @default([])
+  deadlineDate                String
+  deadlineLabel               String
+  isClosingSoon               Boolean  @default(false)
+  isRolling                   Boolean  @default(false)
+  opensDate                   String?
+  publishedOrder              Int      @default(100)
+  location                    String
+  workMode                    String
+  availabilityNote            String
+  sourceLabel                 String
+  officialUrl                 String
+  sourceUrl                   String
+  publicationStatus           String   @default("draft")
+  verificationStatus          String   @default("unverified")
+  isDemoRecord                Boolean  @default(true)
+  updatedLabel                String   @default("10 Dec")
+  reliabilityNote             String   @default("Pending verification")
+  correctionNote              String?
+  criteriaSummaryEducation    String   @default("See official website guidelines.")
+  criteriaSummaryAcademic     String   @default("Official cutoffs listed on source portal.")
+  criteriaSummaryIncome       String   @default("Not specified in summary.")
+  criteriaSummaryLocationAndAge String @default("Pan-India eligibility.")
+  mandatoryDocuments          String[] @default([])
+  optionalDocuments           String[] @default([])
+  applicationSteps            Json     @default("[]")
+  createdAt                   DateTime @default(now())
+  updatedAt                   DateTime @updatedAt
+
+  eligibilityRule   EligibilityRule?
+  savedBy           SavedOpportunity[]
+  trackedBy         TrackedApplication[]
+
+  @@index([category])
+  @@index([publicationStatus])
+  @@index([verificationStatus])
+  @@index([deadlineDate])
+}
+
+model EligibilityRule {
+  id                     String   @id @default(cuid())
+  opportunityId          String   @unique
+  criteriaUnpublished    Boolean  @default(false)
+  educationLevels        String[] @default([])
+  coursesOrBranches      String[] @default([])
+  minCgpa                Float?
+  minPercentage          Float?
+  maxAnnualIncomeInr     Int?
+  requiredStates         String[] @default([])
+  maxAge                 Int?
+  requiredSkills         String[] @default([])
+  requiresCurrentStudent Boolean  @default(false)
+  createdAt              DateTime @default(now())
+  updatedAt              DateTime @updatedAt
+
+  opportunity Opportunity @relation(fields: [opportunityId], references: [id], onDelete: Cascade)
+}
+
+model SavedOpportunity {
+  id                String   @id @default(cuid())
+  userId            String
+  opportunityId     String
+  reminderDateLabel String?
+  createdAt         DateTime @default(now())
+  updatedAt         DateTime @updatedAt
+
+  user        User        @relation(fields: [userId], references: [id], onDelete: Cascade)
+  opportunity Opportunity @relation(fields: [opportunityId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, opportunityId])
+  @@index([userId])
+  @@index([opportunityId])
+}
+
+model TrackedApplication {
+  id                String   @id @default(cuid())
+  userId            String
+  opportunityId     String
+  status            String   @default("preparing-documents")
+  appliedDateLabel  String?
+  savedDateLabel    String
+  nextAction        String
+  reminderDateLabel String?
+  createdAt         DateTime @default(now())
+  updatedAt         DateTime @updatedAt
+
+  user           User                       @relation(fields: [userId], references: [id], onDelete: Cascade)
+  opportunity    Opportunity                @relation(fields: [opportunityId], references: [id], onDelete: Cascade)
+  checklistItems ApplicationChecklistItem[]
+  notes          ApplicationNote[]
+
+  @@unique([userId, opportunityId])
+  @@index([userId])
+  @@index([status])
+}
+
+model ApplicationNote {
+  id            String   @id @default(cuid())
+  applicationId String
+  content       String
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+
+  application TrackedApplication @relation(fields: [applicationId], references: [id], onDelete: Cascade)
+
+  @@index([applicationId])
+}
+
+model ApplicationChecklistItem {
+  id            String   @id @default(cuid())
+  applicationId String
+  label         String
+  completed     Boolean  @default(false)
+  sortOrder     Int      @default(0)
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+
+  application TrackedApplication @relation(fields: [applicationId], references: [id], onDelete: Cascade)
+
+  @@index([applicationId])
+}
+
+model UserNotificationPreference {
+  id                      String   @id @default(cuid())
+  userId                  String   @unique
+  emailDeadlineAlerts     Boolean  @default(true)
+  smsDeadlineAlerts       Boolean  @default(false)
+  weeklyDigest            Boolean  @default(true)
+  closingSoonAlerts       Boolean  @default(true)
+  newScholarshipAlerts    Boolean  @default(true)
+  newInternshipAlerts     Boolean  @default(true)
+  reminderLeadDays        String   @default("3")
+  useFinancialForMatching Boolean  @default(true)
+  maskSensitiveSummaries  Boolean  @default(true)
+  showDemoLabels          Boolean  @default(true)
+  createdAt               DateTime @default(now())
+  updatedAt               DateTime @updatedAt
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model AdminAuditLog {
+  id          String   @id @default(cuid())
+  actorUserId String?
+  action      String
+  entityType  String
+  entityId    String?
+  summary     String
+  createdAt   DateTime @default(now())
+
+  actor User? @relation("AdminActorLogs", fields: [actorUserId], references: [id], onDelete: SetNull)
+
+  @@index([actorUserId])
+  @@index([createdAt])
+}

@@ -1,0 +1,1022 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Discover Opportunities — FindMyBenefit</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-navy': '#101C38',
+        'brand-violet': '#7566F5',
+        'brand-white': '#FFFFFF',
+        'primary-10': '#160066',
+        'primary-30': '#3F28BE',
+        'primary-40': '#5746D6',
+        'primary-50': '#7161F0',
+        'primary-80': '#C6BFFF',
+        'primary-90': '#E4DFFF',
+        'primary-95': '#F3EEFF',
+        'secondary-10': '#0E1A36',
+        'secondary-20': '#24304D',
+        'secondary-30': '#3B4664',
+        'secondary-90': '#DAE2FF',
+        'secondary-95': '#EEF0FF',
+        'light-primary': '#5543D3',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#6E5FEE',
+        'light-on-primary-container': '#FFFBFF',
+        'light-secondary': '#525E7D',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#CED9FE',
+        'light-on-secondary-container': '#535E7E',
+        'light-tertiary': '#8B4C00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#AF6100',
+        'light-on-tertiary-container': '#FFFBFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FCF8FF',
+        'light-on-background': '#1C1B23',
+        'light-surface': '#FCF8FF',
+        'light-surface-dim': '#DCD8E4',
+        'light-surface-bright': '#FCF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F2FE',
+        'light-surface-container': '#F0ECF8',
+        'light-surface-container-high': '#EBE6F3',
+        'light-surface-container-highest': '#E5E0ED',
+        'light-on-surface': '#1C1B23',
+        'light-surface-variant': '#E5E0F3',
+        'light-on-surface-variant': '#474554',
+        'light-outline': '#787586',
+        'light-outline-variant': '#C8C4D7',
+        'light-inverse-surface': '#312F38',
+        'light-inverse-on-surface': '#F3EFFB',
+        'light-inverse-primary': '#C6BFFF',
+        'light-success': '#006C49',
+        'light-on-success': '#FFFFFF',
+        'light-success-container': '#6FFBBE',
+        'light-on-success-container': '#002113',
+        'light-warning': '#855300',
+        'light-on-warning': '#FFFFFF',
+        'light-warning-container': '#FFDDB8',
+        'light-on-warning-container': '#2A1700',
+        'dark-primary': '#C6BFFF',
+        'dark-on-primary': '#2800A0',
+        'dark-primary-container': '#8C80FF',
+        'dark-on-primary-container': '#0B0044',
+        'dark-secondary': '#BAC6EA',
+        'dark-on-secondary': '#24304D',
+        'dark-secondary-container': '#3D4867',
+        'dark-on-secondary-container': '#ACB8DB',
+        'dark-tertiary': '#FFB779',
+        'dark-on-tertiary': '#4C2700',
+        'dark-tertiary-container': '#D37B1D',
+        'dark-on-tertiary-container': '#1C0B00',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#13121B',
+        'dark-on-background': '#E5E0ED',
+        'dark-surface': '#13121B',
+        'dark-surface-dim': '#13121B',
+        'dark-surface-bright': '#3A3841',
+        'dark-surface-container-lowest': '#0E0D15',
+        'dark-surface-container-low': '#1C1B23',
+        'dark-surface-container': '#201F27',
+        'dark-surface-container-high': '#2A2932',
+        'dark-surface-container-highest': '#35343D',
+        'dark-on-surface': '#E5E0ED',
+        'dark-surface-variant': '#474554',
+        'dark-on-surface-variant': '#C8C4D7',
+        'dark-outline': '#928EA0',
+        'dark-outline-variant': '#474554',
+        'dark-inverse-surface': '#E5E0ED',
+        'dark-inverse-on-surface': '#312F38',
+        'dark-inverse-primary': '#5746D6',
+        'dark-success': '#4EDEA3',
+        'dark-on-success': '#003824',
+        'dark-success-container': '#005236',
+        'dark-on-success-container': '#6FFBBE',
+        'dark-warning': '#FFB95F',
+        'dark-on-warning': '#472A00',
+        'dark-warning-container': '#653E00',
+        'dark-on-warning-container': '#FFDDB8',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Display"', 'sans-serif'],
+        'headline': ['"Red Hat Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-1.2px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md': ['40px', { lineHeight: '48px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Display:wght@600;700&amp;family=Source+Code+Pro:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-primary-90 selection:text-primary-10">
+  <div class="min-h-[1024px] flex bg-light-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Mobile Sidebar Backdrop -->
+    <div id="sidebar-backdrop" class="hidden fixed inset-0 z-40 bg-brand-navy/40 lg:hidden"></div>
+
+    <!-- Sidebar -->
+    <aside id="app-sidebar" aria-label="Main sidebar" class="fixed inset-y-0 left-0 z-50 w-64 bg-light-surface-container-lowest border-r border-light-outline-variant transform -translate-x-full lg:translate-x-0 lg:static lg:inset-auto transition-transform duration-surface-enter flex flex-col justify-between min-h-[1024px] shrink-0" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div class="flex flex-col gap-gutter-md p-gutter-md">
+        <!-- Brand Header -->
+        <div class="flex items-center justify-between px-2 py-2">
+          <a href="../findmybenefit-landing/FindMyBenefitLanding.html" class="inline-flex items-center gap-2.5">
+            <span class="w-8 h-8 rounded-DEFAULT bg-brand-navy text-brand-white flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-body-md text-primary-80" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">auto_awesome</span>
+            </span>
+            <span class="font-headline text-title-md text-brand-navy">FindMyBenefit</span>
+          </a>
+          <button id="close-sidebar-btn" type="button" aria-label="Close sidebar" class="lg:hidden p-1.5 rounded-DEFAULT text-light-on-surface-variant hover:bg-primary-95 min-w-0">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <!-- Primary Navigation -->
+        <nav class="flex flex-col gap-1">
+          <a href="../user-dashboard/MainDashboard.html" class="flex items-center gap-gutter-sm px-3 py-2 rounded-DEFAULT text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-brand-navy font-label text-label-md transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">dashboard</span>
+            <span>Overview</span>
+          </a>
+          <a href="#discover" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded-DEFAULT bg-primary-95 text-light-primary font-label text-label-md">
+            <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">explore</span>
+            <span>Discover Opportunities</span>
+          </a>
+          <a href="#scholarships" class="flex items-center gap-gutter-sm px-3 py-2 rounded-DEFAULT text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-brand-navy font-label text-label-md transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">school</span>
+            <span>Scholarships</span>
+          </a>
+          <a href="#internships" class="flex items-center gap-gutter-sm px-3 py-2 rounded-DEFAULT text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-brand-navy font-label text-label-md transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">work</span>
+            <span>Internships</span>
+          </a>
+          <a href="#jobs" class="flex items-center gap-gutter-sm px-3 py-2 rounded-DEFAULT text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-brand-navy font-label text-label-md transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">trending_up</span>
+            <span>Jobs</span>
+          </a>
+          <a href="#schemes" class="flex items-center gap-gutter-sm px-3 py-2 rounded-DEFAULT text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-brand-navy font-label text-label-md transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">account_balance</span>
+            <span>Government Schemes</span>
+          </a>
+
+          <div class="my-2 border-t border-light-outline-variant"></div>
+
+          <a href="#saved" class="flex items-center justify-between px-3 py-2 rounded-DEFAULT text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-brand-navy font-label text-label-md transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">bookmark</span>
+              <span>Saved Opportunities</span>
+            </span>
+            <span class="font-mono text-mono-sm text-light-primary tabular-nums">7</span>
+          </a>
+          <a href="#applications" class="flex items-center justify-between px-3 py-2 rounded-DEFAULT text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-brand-navy font-label text-label-md transition-colors duration-state-change">
+            <span class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">assignment_turned_in</span>
+              <span>My Applications</span>
+            </span>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">4</span>
+          </a>
+          <a href="#ai-assistant" class="flex items-center gap-gutter-sm px-3 py-2 rounded-DEFAULT text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-brand-navy font-label text-label-md transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">auto_awesome</span>
+            <span>AI Assistant</span>
+          </a>
+
+          <div class="my-2 border-t border-light-outline-variant"></div>
+
+          <a href="../onboarding-personal-info/PersonalInformation.html" class="flex items-center gap-gutter-sm px-3 py-2 rounded-DEFAULT text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-brand-navy font-label text-label-md transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">person</span>
+            <span>My Profile</span>
+          </a>
+          <a href="#settings" class="flex items-center gap-gutter-sm px-3 py-2 rounded-DEFAULT text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-brand-navy font-label text-label-md transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">settings</span>
+            <span>Settings</span>
+          </a>
+        </nav>
+      </div>
+
+      <!-- Sidebar Bottom Profile Pill -->
+      <div class="p-gutter-md border-t border-light-outline-variant">
+        <div class="p-gutter-sm rounded-lg bg-light-surface-container-low border border-light-outline-variant flex items-center gap-2.5">
+          <span class="w-8 h-8 rounded-full bg-brand-navy text-brand-white flex items-center justify-center font-label text-label-sm shrink-0">AR</span>
+          <div class="min-w-0">
+            <p class="font-label text-label-md text-brand-navy truncate">Arpan (Demo)</p>
+            <p class="font-body text-label-sm text-light-on-surface-variant truncate">B.Tech CSE • Pune</p>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content Shell -->
+    <div class="flex-1 flex flex-col min-w-0">
+
+      <!-- Top Navigation -->
+      <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant">
+        <div class="px-gutter-md sm:px-gutter-lg h-16 flex items-center justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm flex-1 max-w-xl">
+            <button id="open-sidebar-btn" type="button" aria-label="Open sidebar" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-DEFAULT border border-light-outline-variant text-brand-navy hover:bg-primary-95">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu</span>
+            </button>
+            <div class="relative flex-1">
+              <span class="material-symbols-outlined text-title-md text-light-on-surface-variant absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" aria-hidden="true">search</span>
+              <input type="search" aria-label="Global search" placeholder="Search opportunities, organizations, keywords..." class="w-full rounded-DEFAULT border border-light-outline-variant bg-light-surface pl-10 pr-4 py-2 font-body text-body-sm text-brand-navy placeholder:text-light-on-surface-variant focus:border-brand-violet focus:ring-2 focus:ring-primary-90 focus:outline-none">
+            </div>
+          </div>
+
+          <div class="flex items-center gap-gutter-sm">
+            <button type="button" aria-label="Notifications" class="relative inline-flex items-center justify-center w-10 h-10 rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-lowest text-brand-navy hover:bg-primary-95 transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">notifications</span>
+              <span class="absolute top-2 right-2 w-2 h-2 rounded-full bg-brand-violet"></span>
+            </button>
+            <button type="button" aria-label="Help" class="hidden sm:inline-flex items-center justify-center w-10 h-10 rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-lowest text-brand-navy hover:bg-primary-95 transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">help_outline</span>
+            </button>
+            <button type="button" aria-label="Open profile menu" class="inline-flex items-center gap-2 pl-1.5 pr-2.5 py-1 rounded-full border border-light-outline-variant bg-light-surface-container-lowest hover:border-brand-violet transition-colors duration-state-change">
+              <span class="w-7 h-7 rounded-full bg-brand-navy text-brand-white flex items-center justify-center font-label text-label-sm">AR</span>
+              <span class="hidden sm:inline font-label text-label-md text-brand-navy">Arpan</span>
+              <span class="material-symbols-outlined text-label-md text-light-on-surface-variant" aria-hidden="true">expand_more</span>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <!-- Main Discovery Workspace -->
+      <main id="discover" class="flex-1 p-gutter-md sm:p-gutter-lg max-w-7xl w-full mx-auto flex flex-col gap-gutter-lg">
+
+        <!-- Page Header & AI Search Bar -->
+        <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+            <div>
+              <h1 class="font-headline text-headline-lg text-brand-navy">Discover Opportunities</h1>
+              <p class="font-body text-body-md text-light-on-surface-variant">Find scholarships, internships, jobs and benefits that match your profile.</p>
+            </div>
+            <span class="self-start sm:self-auto px-3 py-1 rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-sm text-light-on-surface-variant">Illustrative Demo Catalog</span>
+          </div>
+
+          <!-- Prominent AI Search Field -->
+          <form id="ai-search-form" class="flex flex-col sm:flex-row gap-gutter-sm">
+            <div class="relative flex-1">
+              <span class="material-symbols-outlined text-title-md text-light-primary absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">auto_awesome</span>
+              <input id="ai-search-input" type="text" aria-label="Ask AI to search opportunities" placeholder="Ask AI: Find paid internships for B.Tech CSE students..." class="w-full rounded-DEFAULT border border-light-outline-variant bg-light-surface pl-11 pr-4 py-3 font-body text-body-md text-brand-navy placeholder:text-light-on-surface-variant focus:border-brand-violet focus:ring-2 focus:ring-primary-90 focus:outline-none">
+            </div>
+            <button type="submit" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-DEFAULT bg-light-primary text-light-on-primary hover:bg-primary-40 active:bg-primary-30 font-label text-label-lg transition-colors duration-state-change shadow-sm shrink-0">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">auto_awesome</span>
+              <span>Search with AI</span>
+            </button>
+          </form>
+
+          <!-- Category Tabs -->
+          <div class="flex flex-wrap items-center gap-2 pt-gutter-xs" role="tablist" aria-label="Opportunity categories">
+            <button type="button" data-cat="all" class="cat-tab inline-flex items-center gap-2 px-3.5 py-2 rounded-DEFAULT bg-brand-navy text-brand-white font-label text-label-md transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-label-md" aria-hidden="true">apps</span>
+              <span>All Opportunities</span>
+              <span class="font-mono text-mono-sm opacity-80 tabular-nums">18</span>
+            </button>
+            <button type="button" data-cat="scholarship" class="cat-tab inline-flex items-center gap-2 px-3.5 py-2 rounded-DEFAULT bg-light-surface-container-low text-brand-navy border border-light-outline-variant hover:border-brand-violet font-label text-label-md transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-label-md text-light-primary" aria-hidden="true">school</span>
+              <span>Scholarships</span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">5</span>
+            </button>
+            <button type="button" data-cat="internship" class="cat-tab inline-flex items-center gap-2 px-3.5 py-2 rounded-DEFAULT bg-light-surface-container-low text-brand-navy border border-light-outline-variant hover:border-brand-violet font-label text-label-md transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-label-md text-light-primary" aria-hidden="true">work</span>
+              <span>Paid Internships</span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">4</span>
+            </button>
+            <button type="button" data-cat="job" class="cat-tab inline-flex items-center gap-2 px-3.5 py-2 rounded-DEFAULT bg-light-surface-container-low text-brand-navy border border-light-outline-variant hover:border-brand-violet font-label text-label-md transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-label-md text-light-primary" aria-hidden="true">trending_up</span>
+              <span>Jobs</span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">4</span>
+            </button>
+            <button type="button" data-cat="scheme" class="cat-tab inline-flex items-center gap-2 px-3.5 py-2 rounded-DEFAULT bg-light-surface-container-low text-brand-navy border border-light-outline-variant hover:border-brand-violet font-label text-label-md transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-label-md text-light-primary" aria-hidden="true">account_balance</span>
+              <span>Government Schemes</span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">3</span>
+            </button>
+            <button type="button" data-cat="skill" class="cat-tab inline-flex items-center gap-2 px-3.5 py-2 rounded-DEFAULT bg-light-surface-container-low text-brand-navy border border-light-outline-variant hover:border-brand-violet font-label text-label-md transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-label-md text-light-primary" aria-hidden="true">psychology</span>
+              <span>Skill Development</span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">2</span>
+            </button>
+          </div>
+        </section>
+
+        <!-- AI Matching Insight Panel -->
+        <section class="bg-light-surface-container-low border border-primary-90 rounded-xl p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-2.5">
+              <span class="w-9 h-9 rounded-DEFAULT bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">auto_awesome</span>
+              </span>
+              <div>
+                <h2 class="font-headline text-headline-sm text-brand-navy">Your profile matches these opportunities.</h2>
+                <p class="font-body text-body-sm text-light-on-surface-variant">AI compares your degree, skills, and location against official rules—and flags any missing info.</p>
+              </div>
+            </div>
+            <a href="../onboarding-financial/FinancialBackground.html" class="inline-flex items-center gap-1.5 font-label text-label-md text-light-primary hover:underline shrink-0">
+              <span>Complete your profile (85%)</span>
+              <span class="material-symbols-outlined text-label-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md">
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-1">
+              <span class="font-label text-label-sm text-light-success flex items-center gap-1.5">
+                <span class="material-symbols-outlined text-label-md" aria-hidden="true">check_circle</span>
+                <span>Why it matches</span>
+              </span>
+              <p class="font-body text-body-sm text-brand-navy">B.Tech CSE (3rd Yr), 8.7 CGPA, Python &amp; React skills, and Maharashtra domicile.</p>
+            </div>
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-1">
+              <span class="font-label text-label-sm text-light-primary flex items-center gap-1.5">
+                <span class="material-symbols-outlined text-label-md" aria-hidden="true">info</span>
+                <span>Missing eligibility info</span>
+              </span>
+              <p class="font-body text-body-sm text-brand-navy">Optional annual family income range is unset, keeping need-based grants as preliminary.</p>
+            </div>
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-1">
+              <span class="font-label text-label-sm text-brand-navy flex items-center gap-1.5">
+                <span class="material-symbols-outlined text-label-md text-light-on-surface-variant" aria-hidden="true">description</span>
+                <span>Documents &amp; skills needed</span>
+              </span>
+              <p class="font-body text-body-sm text-light-on-surface-variant">Keep bonafide student ID, latest semester marksheet, and GitHub portfolio ready.</p>
+            </div>
+          </div>
+
+          <!-- Eligibility Tier Legend -->
+          <div class="flex flex-wrap items-center gap-gutter-lg pt-gutter-xs text-label-sm">
+            <span class="inline-flex items-center gap-1.5 font-label text-label-sm text-brand-navy">
+              <span class="w-2.5 h-2.5 rounded-full bg-light-success"></span>
+              <span>Confirmed eligibility</span>
+            </span>
+            <span class="inline-flex items-center gap-1.5 font-label text-label-sm text-brand-navy">
+              <span class="w-2.5 h-2.5 rounded-full bg-light-primary"></span>
+              <span>Preliminary match (needs verification)</span>
+            </span>
+            <span class="inline-flex items-center gap-1.5 font-label text-label-sm text-light-on-surface-variant">
+              <span class="w-2.5 h-2.5 rounded-full bg-light-outline"></span>
+              <span>Eligibility unknown</span>
+            </span>
+          </div>
+        </section>
+
+        <!-- Filters + Results Split -->
+        <div class="grid grid-cols-1 xl:grid-cols-12 gap-gutter-lg items-start">
+
+          <!-- Filters Panel -->
+          <aside aria-label="Opportunity filters" class="xl:col-span-3 bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-md shadow-sm flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between pb-gutter-sm border-b border-light-outline-variant">
+              <h2 class="font-headline text-headline-sm text-brand-navy">Filters</h2>
+              <button id="clear-filters-btn" type="button" class="font-label text-label-sm text-light-primary hover:underline">Clear All</button>
+            </div>
+
+            <form id="filters-form" class="flex flex-col gap-gutter-md">
+              <div class="flex flex-col gap-1">
+                <label for="f-type" class="font-label text-label-sm text-brand-navy">Opportunity Type</label>
+                <select id="f-type" class="w-full rounded-DEFAULT border border-light-outline-variant bg-light-surface px-3 py-2 font-body text-body-sm text-brand-navy focus:border-brand-violet focus-visible:ring-2 focus-visible:ring-brand-violet focus:outline-none">
+                  <option value="all">All Types</option>
+                  <option value="scholarship">Scholarships</option>
+                  <option value="internship">Paid Internships</option>
+                  <option value="job">Jobs</option>
+                  <option value="scheme">Government Schemes</option>
+                  <option value="skill">Skill Development</option>
+                </select>
+              </div>
+
+              <div class="flex flex-col gap-1">
+                <label for="f-edu" class="font-label text-label-sm text-brand-navy">Education Level</label>
+                <select id="f-edu" class="w-full rounded-DEFAULT border border-light-outline-variant bg-light-surface px-3 py-2 font-body text-body-sm text-brand-navy focus:border-brand-violet focus-visible:ring-2 focus-visible:ring-brand-violet focus:outline-none">
+                  <option>Undergraduate (B.Tech / B.Sc / B.Com)</option>
+                  <option>Postgraduate</option>
+                  <option>Diploma / Polytechnic</option>
+                  <option>Class 12</option>
+                </select>
+              </div>
+
+              <div class="flex flex-col gap-1">
+                <label for="f-field" class="font-label text-label-sm text-brand-navy">Field of Study</label>
+                <select id="f-field" class="w-full rounded-DEFAULT border border-light-outline-variant bg-light-surface px-3 py-2 font-body text-body-sm text-brand-navy focus:border-brand-violet focus-visible:ring-2 focus-visible:ring-brand-violet focus:outline-none">
+                  <option>Computer Science &amp; IT</option>
+                  <option>All Engineering</option>
+                  <option>Commerce &amp; Management</option>
+                  <option>Arts &amp; Public Policy</option>
+                </select>
+              </div>
+
+              <div class="flex flex-col gap-1">
+                <label for="f-location" class="font-label text-label-sm text-brand-navy">Location</label>
+                <input id="f-location" type="text" placeholder="e.g. Bengaluru, Pune, Pan-India" class="w-full rounded-DEFAULT border border-light-outline-variant bg-light-surface px-3 py-2 font-body text-body-sm text-brand-navy focus:border-brand-violet focus-visible:ring-2 focus-visible:ring-brand-violet focus:outline-none">
+              </div>
+
+              <div class="flex flex-col gap-1.5">
+                <span class="font-label text-label-sm text-brand-navy">Work Mode</span>
+                <div class="flex flex-wrap gap-2">
+                  <label class="inline-flex items-center gap-1.5 text-body-sm text-brand-navy cursor-pointer">
+                    <input type="checkbox" checked class="rounded-sm text-light-primary focus:ring-brand-violet">
+                    <span>Remote</span>
+                  </label>
+                  <label class="inline-flex items-center gap-1.5 text-body-sm text-brand-navy cursor-pointer">
+                    <input type="checkbox" checked class="rounded-sm text-light-primary focus:ring-brand-violet">
+                    <span>Hybrid</span>
+                  </label>
+                  <label class="inline-flex items-center gap-1.5 text-body-sm text-brand-navy cursor-pointer">
+                    <input type="checkbox" class="rounded-sm text-light-primary focus:ring-brand-violet">
+                    <span>On-site</span>
+                  </label>
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-1.5">
+                <span class="font-label text-label-sm text-brand-navy">Compensation</span>
+                <div class="flex gap-3">
+                  <label class="inline-flex items-center gap-1.5 text-body-sm text-brand-navy cursor-pointer">
+                    <input type="checkbox" checked class="rounded-sm text-light-primary focus:ring-brand-violet">
+                    <span>Paid / Grant</span>
+                  </label>
+                  <label class="inline-flex items-center gap-1.5 text-body-sm text-brand-navy cursor-pointer">
+                    <input type="checkbox" class="rounded-sm text-light-primary focus:ring-brand-violet">
+                    <span>Unpaid</span>
+                  </label>
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-1">
+                <label for="f-stipend" class="font-label text-label-sm text-brand-navy">Minimum Stipend</label>
+                <select id="f-stipend" class="w-full rounded-DEFAULT border border-light-outline-variant bg-light-surface px-3 py-2 font-body text-body-sm text-brand-navy focus:border-brand-violet focus-visible:ring-2 focus-visible:ring-brand-violet focus:outline-none">
+                  <option>Any amount</option>
+                  <option>₹10,000+ / month</option>
+                  <option>₹25,000+ / month</option>
+                  <option>₹50,000+ / year (Grants)</option>
+                </select>
+              </div>
+
+              <div class="flex flex-col gap-1">
+                <label for="f-deadline" class="font-label text-label-sm text-brand-navy">Application Deadline</label>
+                <select id="f-deadline" class="w-full rounded-DEFAULT border border-light-outline-variant bg-light-surface px-3 py-2 font-body text-body-sm text-brand-navy focus:border-brand-violet focus-visible:ring-2 focus-visible:ring-brand-violet focus:outline-none">
+                  <option>Anytime</option>
+                  <option>Within 7 days</option>
+                  <option>This month</option>
+                  <option>Rolling / Open</option>
+                </select>
+              </div>
+
+              <div class="flex flex-col gap-1">
+                <label for="f-elig" class="font-label text-label-sm text-brand-navy">Eligibility Status</label>
+                <select id="f-elig" class="w-full rounded-DEFAULT border border-light-outline-variant bg-light-surface px-3 py-2 font-body text-body-sm text-brand-navy focus:border-brand-violet focus-visible:ring-2 focus-visible:ring-brand-violet focus:outline-none">
+                  <option value="all">All Statuses</option>
+                  <option value="confirmed">Confirmed Eligibility</option>
+                  <option value="preliminary">Preliminary Match</option>
+                  <option value="unknown">Eligibility Unknown</option>
+                </select>
+              </div>
+
+              <button id="apply-filters-btn" type="button" class="w-full py-2.5 px-gutter-md rounded-DEFAULT bg-light-primary text-light-on-primary hover:bg-primary-40 font-label text-label-md transition-colors duration-state-change">Apply Filters</button>
+            </form>
+          </aside>
+
+          <!-- Results Column -->
+          <div class="xl:col-span-9 flex flex-col gap-gutter-md">
+
+            <!-- Results Toolbar -->
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xl px-gutter-md py-3 flex flex-wrap items-center justify-between gap-gutter-sm">
+              <div class="flex items-center gap-3">
+                <span id="results-count" class="font-label text-label-md text-brand-navy tabular-nums">Showing 6 illustrative opportunities</span>
+                <!-- Interactive State Preview Switcher -->
+                <div class="hidden md:inline-flex items-center gap-1 p-0.5 rounded-DEFAULT bg-light-surface-container-low border border-light-outline-variant">
+                  <button type="button" data-state-view="results" class="state-view-btn px-2 py-1 rounded-sm bg-light-surface-container-lowest text-brand-navy font-label text-label-sm shadow-sm">Results</button>
+                  <button type="button" data-state-view="empty" class="state-view-btn px-2 py-1 rounded-sm text-light-on-surface-variant hover:text-brand-navy font-label text-label-sm">Empty</button>
+                  <button type="button" data-state-view="loading" class="state-view-btn px-2 py-1 rounded-sm text-light-on-surface-variant hover:text-brand-navy font-label text-label-sm">Loading</button>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-gutter-sm">
+                <label for="sort-select" class="font-label text-label-sm text-light-on-surface-variant">Sort by:</label>
+                <select id="sort-select" class="rounded-DEFAULT border border-light-outline-variant bg-light-surface px-3 py-1.5 font-label text-label-sm text-brand-navy focus:border-brand-violet focus-visible:ring-2 focus-visible:ring-brand-violet focus:outline-none">
+                  <option>Best Match</option>
+                  <option>Latest</option>
+                  <option>Deadline Soon</option>
+                </select>
+
+                <div class="inline-flex rounded-DEFAULT border border-light-outline-variant overflow-hidden">
+                  <button id="view-grid-btn" type="button" aria-label="Grid view" class="p-1.5 bg-primary-95 text-light-primary">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">grid_view</span>
+                  </button>
+                  <button id="view-list-btn" type="button" aria-label="List view" class="p-1.5 bg-light-surface-container-lowest text-light-on-surface-variant hover:text-brand-navy">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">view_list</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Results Grid -->
+            <div id="results-grid" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md items-stretch">
+
+              <!-- Card 1: Confirmed -->
+              <article data-cat="scholarship" data-elig="confirmed" class="result-card bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md hover:border-brand-violet transition-colors duration-state-change h-full">
+                <div class="flex flex-col gap-gutter-sm">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="px-2.5 py-0.5 rounded-full bg-primary-95 text-light-primary font-label text-label-sm">Scholarships</span>
+                    <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-light-success-container text-light-on-success-container font-mono text-mono-sm tabular-nums">
+                      <span class="material-symbols-outlined text-label-sm" aria-hidden="true">check_circle</span>
+                      <span>96% Confirmed</span>
+                    </span>
+                  </div>
+                  <div>
+                    <h3 class="font-title text-title-md text-brand-navy">National STEM Merit Scholarship</h3>
+                    <p class="font-body text-label-sm text-light-on-surface-variant">Bharati Science Foundation (Illustrative Org)</p>
+                  </div>
+                  <p class="font-body text-body-sm text-light-on-surface-variant">Annual tuition and research stipend for undergraduate engineering students with strong academic standing.</p>
+                  <div class="grid grid-cols-2 gap-2 pt-1 text-body-sm">
+                    <div>
+                      <span class="font-label text-label-sm text-light-on-surface-variant block">Benefit</span>
+                      <span class="font-label text-label-md text-brand-navy tabular-nums">₹75,000 / year</span>
+                    </div>
+                    <div>
+                      <span class="font-label text-label-sm text-light-on-surface-variant block">Deadline</span>
+                      <span class="font-label text-label-md text-brand-navy tabular-nums">28 Dec 2026</span>
+                    </div>
+                    <div class="col-span-2 flex items-center justify-between gap-2 pt-1">
+                      <span class="font-body text-label-sm text-brand-navy">Pan-India • Online</span>
+                      <span class="inline-flex items-center gap-1 font-label text-label-sm text-light-on-surface-variant">
+                        <span class="material-symbols-outlined text-label-sm" aria-hidden="true">open_in_new</span>
+                        <span>Public Portal (Demo)</span>
+                      </span>
+                    </div>
+                  </div>
+                </div>
+                <footer class="flex items-center justify-between gap-2 pt-gutter-sm border-t border-light-outline-variant">
+                  <button type="button" class="px-gutter-md py-2 rounded-DEFAULT bg-light-primary text-light-on-primary hover:bg-primary-40 font-label text-label-md transition-colors duration-state-change">View Details</button>
+                  <button type="button" aria-label="Save National STEM Merit Scholarship" class="save-btn w-9 h-9 rounded-DEFAULT border border-light-outline-variant flex items-center justify-center text-light-on-surface-variant hover:text-light-primary hover:border-brand-violet">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">bookmark_border</span>
+                  </button>
+                </footer>
+              </article>
+
+              <!-- Card 2: Confirmed -->
+              <article data-cat="internship" data-elig="confirmed" class="result-card bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md hover:border-brand-violet transition-colors duration-state-change h-full">
+                <div class="flex flex-col gap-gutter-sm">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="px-2.5 py-0.5 rounded-full bg-primary-95 text-light-primary font-label text-label-sm">Paid Internships</span>
+                    <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-light-success-container text-light-on-success-container font-mono text-mono-sm tabular-nums">
+                      <span class="material-symbols-outlined text-label-sm" aria-hidden="true">check_circle</span>
+                      <span>92% Confirmed</span>
+                    </span>
+                  </div>
+                  <div>
+                    <h3 class="font-title text-title-md text-brand-navy">Software Engineering Summer Intern</h3>
+                    <p class="font-body text-label-sm text-light-on-surface-variant">Kaveri FinTech Labs (Illustrative Org)</p>
+                  </div>
+                  <p class="font-body text-body-sm text-light-on-surface-variant">Build React and Python microservices with mentorship from senior engineers in Bengaluru.</p>
+                  <div class="grid grid-cols-2 gap-2 pt-1 text-body-sm">
+                    <div>
+                      <span class="font-label text-label-sm text-light-on-surface-variant block">Stipend</span>
+                      <span class="font-label text-label-md text-brand-navy tabular-nums">₹35,000 / month</span>
+                    </div>
+                    <div>
+                      <span class="font-label text-label-sm text-light-on-surface-variant block">Deadline</span>
+                      <span class="font-label text-label-md text-light-warning tabular-nums">15 Dec (5d left)</span>
+                    </div>
+                    <div class="col-span-2 flex items-center justify-between gap-2 pt-1">
+                      <span class="font-body text-label-sm text-brand-navy">Bengaluru • Hybrid</span>
+                      <span class="inline-flex items-center gap-1 font-label text-label-sm text-light-on-surface-variant">
+                        <span class="material-symbols-outlined text-label-sm" aria-hidden="true">open_in_new</span>
+                        <span>Company Careers (Demo)</span>
+                      </span>
+                    </div>
+                  </div>
+                </div>
+                <footer class="flex items-center justify-between gap-2 pt-gutter-sm border-t border-light-outline-variant">
+                  <button type="button" class="px-gutter-md py-2 rounded-DEFAULT bg-light-primary text-light-on-primary hover:bg-primary-40 font-label text-label-md transition-colors duration-state-change">View Details</button>
+                  <button type="button" aria-label="Save Software Engineering Summer Intern" class="save-btn w-9 h-9 rounded-DEFAULT border border-brand-violet flex items-center justify-center text-light-primary">
+                    <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">bookmark</span>
+                  </button>
+                </footer>
+              </article>
+
+              <!-- Card 3: Preliminary -->
+              <article data-cat="scheme" data-elig="preliminary" class="result-card bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md hover:border-brand-violet transition-colors duration-state-change h-full">
+                <div class="flex flex-col gap-gutter-sm">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="px-2.5 py-0.5 rounded-full bg-secondary-95 text-brand-navy font-label text-label-sm">Government Schemes</span>
+                    <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-primary-95 text-light-primary font-mono text-mono-sm tabular-nums">
+                      <span>86% Preliminary</span>
+                    </span>
+                  </div>
+                  <div>
+                    <h3 class="font-title text-title-md text-brand-navy">State Higher Education Fee Reimbursement</h3>
+                    <p class="font-body text-label-sm text-light-on-surface-variant">Illustrative State Welfare Department</p>
+                  </div>
+                  <p class="font-body text-body-sm text-light-on-surface-variant">Partial tuition reimbursement for Maharashtra-domiciled students. Requires family income verification.</p>
+                  <div class="grid grid-cols-2 gap-2 pt-1 text-body-sm">
+                    <div>
+                      <span class="font-label text-label-sm text-light-on-surface-variant block">Benefit</span>
+                      <span class="font-label text-label-md text-brand-navy">Up to 50% Tuition</span>
+                    </div>
+                    <div>
+                      <span class="font-label text-label-sm text-light-on-surface-variant block">Deadline</span>
+                      <span class="font-label text-label-md text-brand-navy tabular-nums">18 Jan 2027</span>
+                    </div>
+                    <div class="col-span-2 flex items-center justify-between gap-2 pt-1">
+                      <span class="font-body text-label-sm text-light-primary">Maharashtra • Needs income info</span>
+                      <span class="inline-flex items-center gap-1 font-label text-label-sm text-light-on-surface-variant">
+                        <span class="material-symbols-outlined text-label-sm" aria-hidden="true">open_in_new</span>
+                        <span>State Portal (Demo)</span>
+                      </span>
+                    </div>
+                  </div>
+                </div>
+                <footer class="flex items-center justify-between gap-2 pt-gutter-sm border-t border-light-outline-variant">
+                  <button type="button" class="px-gutter-md py-2 rounded-DEFAULT bg-light-surface-container-lowest text-brand-navy border border-light-outline-variant hover:border-brand-violet font-label text-label-md transition-colors duration-state-change">View Details</button>
+                  <button type="button" aria-label="Save State Higher Education Fee Reimbursement" class="save-btn w-9 h-9 rounded-DEFAULT border border-light-outline-variant flex items-center justify-center text-light-on-surface-variant hover:text-light-primary hover:border-brand-violet">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">bookmark_border</span>
+                  </button>
+                </footer>
+              </article>
+
+              <!-- Card 4: Preliminary -->
+              <article data-cat="skill" data-elig="preliminary" class="result-card bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md hover:border-brand-violet transition-colors duration-state-change h-full">
+                <div class="flex flex-col gap-gutter-sm">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="px-2.5 py-0.5 rounded-full bg-primary-95 text-light-primary font-label text-label-sm">Skill Development</span>
+                    <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-primary-95 text-light-primary font-mono text-mono-sm tabular-nums">
+                      <span>84% Preliminary</span>
+                    </span>
+                  </div>
+                  <div>
+                    <h3 class="font-title text-title-md text-brand-navy">Yuva Cloud &amp; Applied AI Fellowship</h3>
+                    <p class="font-body text-label-sm text-light-on-surface-variant">Deccan Digital Skills Trust (Illustrative Org)</p>
+                  </div>
+                  <p class="font-body text-body-sm text-light-on-surface-variant">12-week instructor-led cloud architecture and AI engineering cohort with exam voucher.</p>
+                  <div class="grid grid-cols-2 gap-2 pt-1 text-body-sm">
+                    <div>
+                      <span class="font-label text-label-sm text-light-on-surface-variant block">Benefit</span>
+                      <span class="font-label text-label-md text-brand-navy">100% Fee Waiver</span>
+                    </div>
+                    <div>
+                      <span class="font-label text-label-sm text-light-on-surface-variant block">Deadline</span>
+                      <span class="font-label text-label-md text-brand-navy">Rolling Cohort</span>
+                    </div>
+                    <div class="col-span-2 flex items-center justify-between gap-2 pt-1">
+                      <span class="font-body text-label-sm text-brand-navy">Remote • Online</span>
+                      <span class="inline-flex items-center gap-1 font-label text-label-sm text-light-on-surface-variant">
+                        <span class="material-symbols-outlined text-label-sm" aria-hidden="true">open_in_new</span>
+                        <span>Trust Portal (Demo)</span>
+                      </span>
+                    </div>
+                  </div>
+                </div>
+                <footer class="flex items-center justify-between gap-2 pt-gutter-sm border-t border-light-outline-variant">
+                  <button type="button" class="px-gutter-md py-2 rounded-DEFAULT bg-light-surface-container-lowest text-brand-navy border border-light-outline-variant hover:border-brand-violet font-label text-label-md transition-colors duration-state-change">View Details</button>
+                  <button type="button" aria-label="Save Yuva Cloud &amp; Applied AI Fellowship" class="save-btn w-9 h-9 rounded-DEFAULT border border-light-outline-variant flex items-center justify-center text-light-on-surface-variant hover:text-light-primary hover:border-brand-violet">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">bookmark_border</span>
+                  </button>
+                </footer>
+              </article>
+
+              <!-- Card 5: Eligibility Unknown (with undisclosed compensation) -->
+              <article data-cat="job" data-elig="unknown" class="result-card bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md hover:border-brand-violet transition-colors duration-state-change h-full">
+                <div class="flex flex-col gap-gutter-sm">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="px-2.5 py-0.5 rounded-full bg-secondary-95 text-brand-navy font-label text-label-sm">Jobs</span>
+                    <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-light-surface-container text-light-on-surface-variant font-mono text-mono-sm">
+                      <span>Eligibility Unknown</span>
+                    </span>
+                  </div>
+                  <div>
+                    <h3 class="font-title text-title-md text-brand-navy">Graduate Systems Engineer Trainee</h3>
+                    <p class="font-body text-label-sm text-light-on-surface-variant">Indus InfraTech Systems (Illustrative Org)</p>
+                  </div>
+                  <p class="font-body text-body-sm text-light-on-surface-variant">Entry-level systems engineering track. Official cutoff criteria not yet published in source.</p>
+                  <div class="grid grid-cols-2 gap-2 pt-1 text-body-sm">
+                    <div>
+                      <span class="font-label text-label-sm text-light-on-surface-variant block">Salary</span>
+                      <span class="font-body text-body-sm text-light-on-surface-variant">Not disclosed</span>
+                    </div>
+                    <div>
+                      <span class="font-label text-label-sm text-light-on-surface-variant block">Deadline</span>
+                      <span class="font-label text-label-md text-brand-navy tabular-nums">22 Jan 2027</span>
+                    </div>
+                    <div class="col-span-2 flex items-center justify-between gap-2 pt-1">
+                      <span class="font-body text-label-sm text-brand-navy">Pune • On-site</span>
+                      <span class="inline-flex items-center gap-1 font-label text-label-sm text-light-on-surface-variant">
+                        <span class="material-symbols-outlined text-label-sm" aria-hidden="true">open_in_new</span>
+                        <span>Careers Page (Demo)</span>
+                      </span>
+                    </div>
+                  </div>
+                </div>
+                <footer class="flex items-center justify-between gap-2 pt-gutter-sm border-t border-light-outline-variant">
+                  <button type="button" class="px-gutter-md py-2 rounded-DEFAULT bg-light-surface-container-lowest text-brand-navy border border-light-outline-variant hover:border-brand-violet font-label text-label-md transition-colors duration-state-change">View Details</button>
+                  <button type="button" aria-label="Save Graduate Systems Engineer Trainee" class="save-btn w-9 h-9 rounded-DEFAULT border border-light-outline-variant flex items-center justify-center text-light-on-surface-variant hover:text-light-primary hover:border-brand-violet">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">bookmark_border</span>
+                  </button>
+                </footer>
+              </article>
+
+              <!-- Card 6: Confirmed -->
+              <article data-cat="internship" data-elig="confirmed" class="result-card bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-md hover:border-brand-violet transition-colors duration-state-change h-full">
+                <div class="flex flex-col gap-gutter-sm">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="px-2.5 py-0.5 rounded-full bg-primary-95 text-light-primary font-label text-label-sm">Paid Internships</span>
+                    <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-light-success-container text-light-on-success-container font-mono text-mono-sm tabular-nums">
+                      <span class="material-symbols-outlined text-label-sm" aria-hidden="true">check_circle</span>
+                      <span>90% Confirmed</span>
+                    </span>
+                  </div>
+                  <div>
+                    <h3 class="font-title text-title-md text-brand-navy">Data Analytics Research Intern</h3>
+                    <p class="font-body text-label-sm text-light-on-surface-variant">Narmada Civic Data Lab (Illustrative Org)</p>
+                  </div>
+                  <p class="font-body text-body-sm text-light-on-surface-variant">Work with Python and SQL on public education datasets in a remote 10-week research sprint.</p>
+                  <div class="grid grid-cols-2 gap-2 pt-1 text-body-sm">
+                    <div>
+                      <span class="font-label text-label-sm text-light-on-surface-variant block">Stipend</span>
+                      <span class="font-label text-label-md text-brand-navy tabular-nums">₹22,000 / month</span>
+                    </div>
+                    <div>
+                      <span class="font-label text-label-sm text-light-on-surface-variant block">Deadline</span>
+                      <span class="font-label text-label-md text-brand-navy tabular-nums">05 Jan 2027</span>
+                    </div>
+                    <div class="col-span-2 flex items-center justify-between gap-2 pt-1">
+                      <span class="font-body text-label-sm text-brand-navy">Remote (India)</span>
+                      <span class="inline-flex items-center gap-1 font-label text-label-sm text-light-on-surface-variant">
+                        <span class="material-symbols-outlined text-label-sm" aria-hidden="true">open_in_new</span>
+                        <span>Lab Portal (Demo)</span>
+                      </span>
+                    </div>
+                  </div>
+                </div>
+                <footer class="flex items-center justify-between gap-2 pt-gutter-sm border-t border-light-outline-variant">
+                  <button type="button" class="px-gutter-md py-2 rounded-DEFAULT bg-light-primary text-light-on-primary hover:bg-primary-40 font-label text-label-md transition-colors duration-state-change">View Details</button>
+                  <button type="button" aria-label="Save Data Analytics Research Intern" class="save-btn w-9 h-9 rounded-DEFAULT border border-light-outline-variant flex items-center justify-center text-light-on-surface-variant hover:text-light-primary hover:border-brand-violet">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">bookmark_border</span>
+                  </button>
+                </footer>
+              </article>
+
+            </div>
+
+            <!-- Empty State (hidden by default, shown when no results match or toggled) -->
+            <div id="empty-state" class="hidden bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-xl text-center flex flex-col items-center gap-gutter-md">
+              <span class="w-14 h-14 rounded-full bg-primary-95 text-light-primary flex items-center justify-center">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">search_off</span>
+              </span>
+              <div class="max-w-md flex flex-col gap-1">
+                <h3 class="font-headline text-headline-sm text-brand-navy">No opportunities match your selected filters</h3>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Try broadening your minimum stipend, work mode, or eligibility status to see more matching programs.</p>
+              </div>
+              <button id="reset-filters-empty-btn" type="button" class="px-gutter-lg py-2.5 rounded-DEFAULT bg-light-primary text-light-on-primary hover:bg-primary-40 font-label text-label-md transition-colors duration-state-change">Reset Filters</button>
+            </div>
+
+            <!-- Loading Skeleton State (hidden by default, toggleable) -->
+            <div id="loading-state" class="hidden grid grid-cols-1 md:grid-cols-2 gap-gutter-md" aria-label="Loading opportunities">
+              <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-md animate-pulse">
+                <div class="flex justify-between">
+                  <div class="h-5 w-24 rounded-full bg-light-surface-container-high"></div>
+                  <div class="h-5 w-28 rounded-full bg-light-surface-container-high"></div>
+                </div>
+                <div class="h-6 w-3/4 rounded-DEFAULT bg-light-surface-container-high"></div>
+                <div class="h-4 w-full rounded-DEFAULT bg-light-surface-container"></div>
+                <div class="h-4 w-5/6 rounded-DEFAULT bg-light-surface-container"></div>
+                <div class="pt-gutter-sm border-t border-light-outline-variant flex justify-between">
+                  <div class="h-9 w-28 rounded-DEFAULT bg-light-surface-container-high"></div>
+                  <div class="h-9 w-9 rounded-DEFAULT bg-light-surface-container"></div>
+                </div>
+              </div>
+              <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-md animate-pulse">
+                <div class="flex justify-between">
+                  <div class="h-5 w-28 rounded-full bg-light-surface-container-high"></div>
+                  <div class="h-5 w-24 rounded-full bg-light-surface-container-high"></div>
+                </div>
+                <div class="h-6 w-2/3 rounded-DEFAULT bg-light-surface-container-high"></div>
+                <div class="h-4 w-full rounded-DEFAULT bg-light-surface-container"></div>
+                <div class="h-4 w-4/5 rounded-DEFAULT bg-light-surface-container"></div>
+                <div class="pt-gutter-sm border-t border-light-outline-variant flex justify-between">
+                  <div class="h-9 w-28 rounded-DEFAULT bg-light-surface-container-high"></div>
+                  <div class="h-9 w-9 rounded-DEFAULT bg-light-surface-container"></div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </main>
+
+    </div>
+
+  </div>
+
+  <script>
+    (function () {
+      var sidebar = document.getElementById('app-sidebar');
+      var backdrop = document.getElementById('sidebar-backdrop');
+      var openBtn = document.getElementById('open-sidebar-btn');
+      var closeBtn = document.getElementById('close-sidebar-btn');
+
+      if (openBtn) openBtn.addEventListener('click', function () { sidebar.classList.remove('-translate-x-full'); backdrop.classList.remove('hidden'); });
+      if (closeBtn) closeBtn.addEventListener('click', function () { sidebar.classList.add('-translate-x-full'); backdrop.classList.add('hidden'); });
+      if (backdrop) backdrop.addEventListener('click', function () { sidebar.classList.add('-translate-x-full'); backdrop.classList.add('hidden'); });
+
+      var grid = document.getElementById('results-grid');
+      var emptyState = document.getElementById('empty-state');
+      var loadingState = document.getElementById('loading-state');
+      var countEl = document.getElementById('results-count');
+      var cards = document.querySelectorAll('.result-card');
+      var activeCat = 'all';
+      var activeElig = 'all';
+
+      function updateResults() {
+        var visible = 0;
+        cards.forEach(function (c) {
+          var matchCat = activeCat === 'all' || c.getAttribute('data-cat') === activeCat;
+          var matchElig = activeElig === 'all' || c.getAttribute('data-elig') === activeElig;
+          if (matchCat && matchElig) {
+            c.classList.remove('hidden');
+            visible++;
+          } else {
+            c.classList.add('hidden');
+          }
+        });
+        if (countEl) countEl.textContent = 'Showing ' + visible + ' illustrative ' + (visible === 1 ? 'opportunity' : 'opportunities');
+        if (visible === 0) {
+          grid.classList.add('hidden');
+          emptyState.classList.remove('hidden');
+        } else {
+          grid.classList.remove('hidden');
+          emptyState.classList.add('hidden');
+        }
+        loadingState.classList.add('hidden');
+      }
+
+      document.querySelectorAll('.cat-tab').forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          activeCat = tab.getAttribute('data-cat');
+          document.querySelectorAll('.cat-tab').forEach(function (t) {
+            t.className = 'cat-tab inline-flex items-center gap-2 px-3.5 py-2 rounded-DEFAULT bg-light-surface-container-low text-brand-navy border border-light-outline-variant hover:border-brand-violet font-label text-label-md transition-colors duration-state-change';
+          });
+          tab.className = 'cat-tab inline-flex items-center gap-2 px-3.5 py-2 rounded-DEFAULT bg-brand-navy text-brand-white font-label text-label-md transition-colors duration-state-change';
+          updateResults();
+        });
+      });
+
+      var applyBtn = document.getElementById('apply-filters-btn');
+      var clearBtn = document.getElementById('clear-filters-btn');
+      var resetEmptyBtn = document.getElementById('reset-filters-empty-btn');
+      var fType = document.getElementById('f-type');
+      var fElig = document.getElementById('f-elig');
+
+      if (applyBtn) {
+        applyBtn.addEventListener('click', function () {
+          activeCat = fType ? fType.value : 'all';
+          activeElig = fElig ? fElig.value : 'all';
+          updateResults();
+        });
+      }
+
+      function resetAll() {
+        activeCat = 'all';
+        activeElig = 'all';
+        if (fType) fType.value = 'all';
+        if (fElig) fElig.value = 'all';
+        updateResults();
+      }
+      if (clearBtn) clearBtn.addEventListener('click', resetAll);
+      if (resetEmptyBtn) resetEmptyBtn.addEventListener('click', resetAll);
+
+      // Grid / List toggle
+      var gridBtn = document.getElementById('view-grid-btn');
+      var listBtn = document.getElementById('view-list-btn');
+      if (gridBtn && listBtn) {
+        gridBtn.addEventListener('click', function () {
+          grid.classList.add('md:grid-cols-2');
+          gridBtn.className = 'p-1.5 bg-primary-95 text-light-primary';
+          listBtn.className = 'p-1.5 bg-light-surface-container-lowest text-light-on-surface-variant hover:text-brand-navy';
+        });
+        listBtn.addEventListener('click', function () {
+          grid.classList.remove('md:grid-cols-2');
+          listBtn.className = 'p-1.5 bg-primary-95 text-light-primary';
+          gridBtn.className = 'p-1.5 bg-light-surface-container-lowest text-light-on-surface-variant hover:text-brand-navy';
+        });
+      }
+
+      // State view switcher (Results / Empty / Loading)
+      document.querySelectorAll('.state-view-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var v = btn.getAttribute('data-state-view');
+          document.querySelectorAll('.state-view-btn').forEach(function (b) {
+            b.className = 'state-view-btn px-2 py-1 rounded-sm text-light-on-surface-variant hover:text-brand-navy font-label text-label-sm';
+          });
+          btn.className = 'state-view-btn px-2 py-1 rounded-sm bg-light-surface-container-lowest text-brand-navy font-label text-label-sm shadow-sm';
+          if (v === 'empty') {
+            grid.classList.add('hidden');
+            loadingState.classList.add('hidden');
+            emptyState.classList.remove('hidden');
+          } else if (v === 'loading') {
+            grid.classList.add('hidden');
+            emptyState.classList.add('hidden');
+            loadingState.classList.remove('hidden');
+          } else {
+            updateResults();
+          }
+        });
+      });
+
+      // Bookmark toggle
+      document.querySelectorAll('.save-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var icon = btn.querySelector('.material-symbols-outlined');
+          if (!icon) return;
+          var saved = icon.textContent.trim() === 'bookmark';
+          if (saved) {
+            icon.textContent = 'bookmark_border';
+            icon.style.fontVariationSettings = "'FILL' 0";
+            btn.className = 'save-btn w-9 h-9 rounded-DEFAULT border border-light-outline-variant flex items-center justify-center text-light-on-surface-variant hover:text-light-primary hover:border-brand-violet';
+          } else {
+            icon.textContent = 'bookmark';
+            icon.style.fontVariationSettings = "'FILL' 1";
+            btn.className = 'save-btn w-9 h-9 rounded-DEFAULT border border-brand-violet flex items-center justify-center text-light-primary';
+          }
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

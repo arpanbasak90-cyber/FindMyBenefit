@@ -1,0 +1,73 @@
+:root {
+  /* Core Brand Tokens */
+  --brand-navy: #101C38;
+  --brand-violet: #7566F5;
+  --brand-white: #FFFFFF;
+
+  /* Primary Scale */
+  --primary-10: #160066;
+  --primary-30: #3F28BE;
+  --primary-40: #5746D6;
+  --primary-50: #7161F0;
+  --primary-80: #C6BFFF;
+  --primary-90: #E4DFFF;
+  --primary-95: #F3EEFF;
+
+  /* Secondary Scale */
+  --secondary-10: #0E1A36;
+  --secondary-20: #24304D;
+  --secondary-30: #3B4664;
+  --secondary-90: #DAE2FF;
+  --secondary-95: #EEF0FF;
+
+  /* Semantic Light Surface & Status Tokens */
+  --light-primary: #5543D3;
+  --light-on-primary: #FFFFFF;
+  --light-background: #FCF8FF;
+  --light-surface: #FCF8FF;
+  --light-surface-container-lowest: #FFFFFF;
+  --light-surface-container-low: #F6F2FE;
+  --light-surface-container: #F0ECF8;
+  --light-surface-container-high: #EBE6F3;
+  --light-surface-container-highest: #E5E0ED;
+  --light-on-surface: #1C1B23;
+  --light-on-surface-variant: #474554;
+  --light-outline: #787586;
+  --light-outline-variant: #C8C4D7;
+  --light-success: #006C49;
+  --light-success-container: #6FFBBE;
+  --light-on-success-container: #002113;
+  --light-warning: #855300;
+  --light-warning-container: #FFDDB8;
+  --light-on-warning-container: #2A1700;
+  --light-error: #BA1A1A;
+  --light-error-container: #FFDAD6;
+  --light-on-error-container: #93000A;
+
+  /* Radii & Spacing */
+  --radius-sm: 6px;
+  --radius-default: 10px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --gutter-xs: 4px;
+  --gutter-sm: 8px;
+  --gutter-md: 16px;
+  --gutter-lg: 24px;
+  --gutter-xl: 32px;
+}
+
+.material-symbols-outlined,
+.material-symbols-rounded,
+.material-symbols-sharp,
+.material-icons {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
